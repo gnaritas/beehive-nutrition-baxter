@@ -1,0 +1,19 @@
+{
+  "site": "beehive-nutrition-baxter",
+  "built": "2026-11-30",
+  "claims": [
+    {"fact": "Business name: Beehive Nutrition; legal entity Beehive Nutrition LLC", "source": "UCBJ article 'A New Buzz in Baxter: Beehive Nutrition Set for Grand Opening' https://www.ucbjournal.com/a-new-buzz-in-baxter-beehive-nutrition-set-for-grand-opening/ (read 2026-11-30); Herald-Citizen business-licenses listing published 2026-10-05 ('Beehive Nutrition LLC - 141 B 4th Ave South, Baxter - Eddie Daws') https://www.herald-citizen.com/news/more/business-licenses/article_cedd1c1e-dfb1-515a-8916-7d88d8fddb32.html (read 2026-11-30)"},
+    {"fact": "Address 141b 4th Ave. S., Baxter, TN 38544, next door to Tee Up", "source": "UCBJ article 2026-11-30 ('141b 4th Ave. S., next door to Tee Up in Baxter'); Herald-Citizen license listing 2026-10-05; postal code + street-level lat/lon 36.1542188,-85.6391609 via OpenStreetMap Nominatim geocode read 2026-11-30"},
+    {"fact": "Grand opening Wednesday, Dec. 9, 2026, 2:00-2:30 p.m., Cookeville-Putnam County Chamber of Commerce ribbon-cutting on hand", "source": "UCBJ article 2026-11-30"},
+    {"fact": "Owner Eddie Daws; family runs 11 Oak Nutrition in Cookeville (fifth anniversary celebrated October 2026) and reopened Cookeville Nutrition in November 2026", "source": "UCBJ article 2026-11-30; Herald-Citizen license listing 2026-10-05 ('Cookeville Nutrition of TN LLC - 430 Neal St Suite C, Cookeville - Eddie Daws')"},
+    {"fact": "Savannah Daws, Eddie Daws' daughter, will manage Beehive Nutrition", "source": "UCBJ article 2026-11-30 (per Cookeville-Putnam Chamber)"},
+    {"fact": "Menu categories: loaded teas, beauty teas, protein shakes, rotating seasonal flavors", "source": "UCBJ article 2026-11-30 menu list"},
+    {"fact": "Page category Health Food Restaurant; Facebook intro copy 'Baxter TN Coming Soon!'", "source": "own Facebook Page, logged-out read 2026-11-30 https://www.facebook.com/profile.php?id=61594369783095"},
+    {"fact": "Self-published contact email beehivebaxtertn@gmail.com", "source": "UCBJ article 2026-11-30 ('For more information, email beehivebaxtertn@gmail.com'); same email on own Facebook Page About (logged-out read 2026-11-30)"},
+    {"fact": "Active Instagram presence @beehivebaxtertn under display name 'Beehive Nutrition'", "source": "instagram.com/beehivebaxtertn profile page title, read 2026-11-30"},
+    {"fact": "Chamber invitation copy: 'There's a new buzz in Baxter! Join us for a ribbon cutting celebrating the grand opening of Beehive Nutrition!' and 'Come see what the buzz is about and help us give Beehive Nutrition a warm Baxter welcome!'", "source": "UCBJ article 2026-11-30 (quoting Cookeville-Putnam Chamber)"},
+    {"fact": "No phone number or operating hours published for the Baxter shop as of 2026-11-30 (press, Facebook intro, and Google Maps place card all silent) - therefore omitted from site copy", "source": "UCBJ article 2026-11-30; own Facebook Page About read 2026-11-30; GBP embed pid ChIJ7U7iu77fZogRx9N7SrQkEm4 (scan 2026-11-30)"},
+    {"fact": "Google Maps place card carries the shop name + street address with an empty website field (no owner site)", "source": "GBP embed blob pid ChIJ7U7iu77fZogRx9N7SrQkEm4, scan 2026-11-30; brand variant matrix all RDAP-404 unregistered 2026-11-30 (beehivebaxtertn.com, beehive-baxter.com, baxterbeehive.com, beehivenutritionbaxtertn.com, beehivenutrition.net, 11oaknutrition.com); beehivenutrition.com = broker lander (NameBright 2025-11-29 -> hugedomains.com/domain_profile, re-verified 2026-11-30); baxternutrition.com third-party registered 2001-08-07 (CSC Corporate Domains, Cloudflare NS, serves nothing over HTTP/HTTPS, re-verified 2026-11-30)"}
+  ],
+  "omitted": ["operating hours", "prices", "phone number", "specific flavor names", "product/supplement brands (TX homonym is Herbalife-affiliated; Baxter press never states an affiliate)"]
+}
