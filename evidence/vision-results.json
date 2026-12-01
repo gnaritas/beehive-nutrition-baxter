@@ -1,0 +1,102 @@
+[
+ {
+  "shot": "beauty-teas_desktop.png",
+  "verdict": "MAP-BLANK",
+  "text": "VERDICT: MAP-BLANK"
+ },
+ {
+  "shot": "beauty-teas_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1.  **Header Navigation:** The \"Email the shop\" button is not aligned with the other navigation links (Menu, Loaded Teas, etc.). It sits slightly lower.\n2.  **Hero Section - Description Paragraph:** The text \"Some days you want the tea that feels like doing something nice for you. The beauty-tea counter is Beehive Nutrition's answer to that day.\" has uneven right margins. The first line is longer than the second, and the third line is noticeably shorter than the others, making the paragraph appear jagged on the right.\n3.  **From the other side of the counter - Paragraph 1:** The paragraph beginning \"Beauty teas are tea blends picked and built around the beauty side of the menu...\" has uneven right margins. Some lines are much shorter than others, creating a ragged right edge.\n4.  **From the other side of the counter - Paragraph 2:** The paragraph beginning \"What's on offer turns with the shop's seasonal rotation...\" also exhibits uneven right margins, similar to the paragraph above it.\n5.  **From the other side of the counter - Buttons:** The \"Email the shop\" and \"See protein shakes\" buttons are not vertically aligned; the \"See protein shakes\" button is shifted sli"
+ },
+ {
+  "shot": "contact_desktop.png",
+  "verdict": "MAP-BLANK",
+  "text": "VERDICT: MAP-BLANK"
+ },
+ {
+  "shot": "contact_mobile.png",
+  "verdict": "MAP-BLANK",
+  "text": "VERDICT: MAP-BLANK"
+ },
+ {
+  "shot": "index_desktop.png",
+  "verdict": "MAP-BLANK",
+  "text": "VERDICT: MAP-BLANK"
+ },
+ {
+  "shot": "index_mobile.png",
+  "verdict": "MAP-BLANK",
+  "text": "VERDICT: MAP-BLANK"
+ },
+ {
+  "shot": "loaded-teas_desktop.png",
+  "verdict": "MAP-BLANK",
+  "text": "VERDICT: MAP-BLANK"
+ },
+ {
+  "shot": "loaded-teas_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n\n1.  **Header Navigation:** The \"Email the shop\" button overlaps with the \"Contact\" link.\n2.  **Find the tea counter - Information box:** The date and time for \"GRAND OPENING\" (`Wednesday, December 9, 2026 \u00b7 2:00\u20132:30 p.m.`) wrap to two lines, creating uneven spacing compared to single-line entries like \"EMAIL\" and \"ADDRESS.\"\n3.  **Find the tea counter - Information box:** The \"FOLLOW\" links (`Instagram @beehivebaxtertn \u00b7 Facebook`) wrap to two lines, causing visual inconsistency with the single-line items above.\n4.  **Footer - Copyright:** The copyright text `\u00a9 2026 Beehive Nutrition \u00b7 Baxter, Tennessee \u00b7 Privacy` has an inconsistent line break, with \"Privacy\" appearing on its own line despite seemingly having enough space to stay on the first line or wrapping more naturally."
+ },
+ {
+  "shot": "menu_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1. Header: The text \"BAXTER \u00b7 TENNESSEE\" is slightly cut off at the bottom of the \"E\" in \"TENNESSEE\".\n2. Header Navigation: The \"Email the shop\" button has inconsistent width. It is wider than necessary to contain the text, creating extra padding on the right side compared to the left.\n3. Hero Section (The menu description): The text \"flavor rotation that changes with\" has \"changes with\" on the next line, causing an awkward line break. The line \"every season. Here\u2019s the board as we open; the counter will tell you what\u2019s cold\" has an unnecessary extra space after \"open;\".\n4. Hero Section Buttons: The \"Email the shop\" button and the \"Get directions\" button have inconsistent horizontal spacing between them. There is more space between the two buttons than intended.\n5. Loaded Teas Section: The honey-comb graphic is not vertically centered with the title \"Loaded teas\". It is slightly higher than the title.\n6. Beauty Teas Section: The honey-comb graphic is not vertically centered with the title \"Beauty teas\". It is slightly higher than the title.\n7. Protein Shakes Section: The honey-comb graphic is not vertically centered with the title \"Protein shakes\". It is slightly h"
+ },
+ {
+  "shot": "menu_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1.  **Header Navigation:** The \"Email the shop\" button is misaligned relative to the other navigation links; it sits slightly higher.\n2.  **Hero Section (Buttons):** The \"Get directions\" button has a different vertical padding or height compared to the \"Email the shop\" button, making them appear inconsistently sized. The \"Get directions\" button also appears to have a dashed border which is inconsistent with the solid border of the \"Email the shop\" button.\n3.  **Content Sections (Loaded Teas, Beauty Teas, Protein Shakes, Rotating seasonal flavors):** The horizontal divider lines between each content block are inconsistent in length; some are slightly shorter than others. For example, the line above \"Beauty teas\" is shorter than the line above \"Protein shakes.\"\n4.  **Footer (Beehive Nutrition Address):** The spacing between the address lines (\"141b 4th Ave. S.\" and \"Baxter, TN 38544\") and the email address (\"beehivebaxtert@gmail.com\") is uneven. The line spacing for the address is tighter than the spacing before the email.\n5.  **Footer (Pages Section):** The \"Our Story\" link is misaligned to the right compared to the other links in the \"Pages\" list (\"The Menu,\" \"Load"
+ },
+ {
+  "shot": "notfound_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1. Header: The \"Email the shop\" button's right margin is inconsistent compared to the navigation items' spacing and the overall right padding of the header. It sits too close to the right edge of the page.\n2. Footer - Copyright: The text \"Baxter, Tennessee\" is clipped or cut off at the right edge, indicating an overflow issue within its container or a lack of sufficient padding/margin."
+ },
+ {
+  "shot": "notfound_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n\n1.  **Header Navigation:** The navigation links \"Protein Shakes\" and \"Email the shop\" are partially cut off on the right side of the screen, indicating text overflowing or an inconsistent width for the navigation container.\n2.  **404 Page Content - \"This page left the comb\" heading:** The heading \"This page left the comb\" has \"left the\" on one line and \"comb\" on the next, but the overall alignment and spacing make the word \"comb\" appear slightly misaligned with \"left the\" and the preceding hexagonal icon. It looks visually off-center or like a poor line break.\n3.  **404 Page Content - Description text:** The description \"That page doesn't exist \u2014 no harm done. The menu and the home page are both right this way.\" has a line break after \"this\" that results in \"way.\" being on its own line, creating an uneven and somewhat awkward visual flow.\n4.  **Footer - \"Loaded Teas\" and \"Beauty Teas\":** There is inconsistent spacing between the list items in the \"Pages\" section of the footer. Specifically, \"Loaded Teas\" and \"Beauty Teas\" have less vertical space between them compared to other items in the same list (e.g., \"The Menu\" and \"Loaded Teas\")."
+ },
+ {
+  "shot": "privacy_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1. **Header - \"Email the shop\" button:** The right side of the button is slightly cut off at the edge of the screen.\n2. **Main content - \"Updated 2026-11-30.\":** The period at the end of the sentence is cut off."
+ },
+ {
+  "shot": "privacy_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1. Header: The navigation links \"Menu\", \"Loaded Teas\", \"Protein Shakes\", \"Our Story\", and \"Contact\" are not consistently spaced. The spacing between \"Loaded Teas\" and \"Protein Shakes\" appears slightly wider than between \"Menu\" and \"Loaded Teas\", and also wider than between \"Our Story\" and \"Contact\".\n2. Privacy Content Area: The \"Updated 2026-11-30.\" text has uneven spacing. There is too much vertical space between the \"Updated 2026-11-30.\" text and the \"Back to the menu\" and \"Home\" buttons above it.\n3. Footer - Pages Section: The link \"Contact & Directions\" has an ampersand that is too small and difficult to read.\n4. Footer - Copyright Section: The copyright text \"\u00a9 2026 Beehive Nutrition \u00b7 Baxter, Tennessee \u00b7 Privacy\" wraps onto a second line, with \"Privacy\" starting on a new line. The dot separator (\u00b7) before \"Privacy\" is missing or incorrectly applied, making the line wrap awkward and visually inconsistent with the rest of the inline separated text."
+ },
+ {
+  "shot": "protein-shakes_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1.  **Header**: The text \"Protein Shakes\" in the navigation bar is partially obscured by the \"Email the shop\" button, indicating overlapping elements.\n2.  **Hero Section**: The description text \"A shake should taste like the treat it is and do the job it's for. Beehive Nutrition's shakes are cold, sweet, and built around protein.\" appears to have the words \"cold, sweet, and built around protein.\" line-wrapped in an awkward way, possibly indicating an inconsistent text box width or unoptimized line breaks.\n3.  **Breakfast in a cup section**: The phrase \"Instagram @beehivebaxtertn\" is line-wrapped, with \"@beehivebaxtertn\" on the second line. This is an awkward break that could be avoided with better text wrapping or a slightly wider container.\n4.  **Grab one at the counter section (Left column)**: The text \"Wednesday, December 9, 2026 \u00b7 2:00\u20132:30 p.m. \u00b7 Chamber ribbon cutting at the shop\" has an awkward line break, placing \"Chamber ribbon cutting at the shop\" on a new line. This creates uneven spacing and a visually unappealing break.\n5.  **Footer**: The \"Beehive Nutrition\" text in the first column is left-aligned, while the \"Pages\" and \"Find Us\" column headers are a"
+ },
+ {
+  "shot": "protein-shakes_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1.  **Header**: The text \"BAXTER TENNESSEE\" is slightly misaligned to the left compared to the \"BEEHIVE NUTRITION\" text above it.\n2.  **Navigation**: The \"Email the shop\" button overlaps with the \"Contact\" link.\n3.  **Protein shakes section**: The button \"Get directions\" has a thin, incomplete border.\n4.  **Breakfast in a cup, shake in your hand section**: The text \"Email the shop\" and \"See beauty teas\" buttons are not vertically aligned. The \"See beauty teas\" button has an incomplete border.\n5.  **Grab one at the counter section**: The \"Email the shop\" button and \"Get directions\" button are not vertically aligned. The \"Get directions\" button has a thin, incomplete border.\n6.  **Footer**: The horizontal line above the copyright information does not span the full width of the main content area, making it look visually cut off on the right."
+ },
+ {
+  "shot": "thanks_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n\n1.  **Header**: The \"Email the shop\" button is misaligned with the rest of the navigation items. It sits slightly higher than \"Contact\", \"Our Story\", etc."
+ },
+ {
+  "shot": "thanks_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1.  **Header Navigation:** The \"Protein Shakes\" link in the header navigation is partially cut off on the right side, indicating an overflow or insufficient space for the text.\n2.  **\"Message sent\" section:** The email address \"beehivebaxtertn@gmail.com\" and the text \"or get directions to the shop.\" are wrapping onto a new line, but the line break feels slightly awkward given the available space, creating an uneven visual flow. This could be improved with better word wrapping or adjusting the line-height/width of the container.\n3.  **Footer - Find Us:** The \"Get directions\" link has a lowercase 'd' which is inconsistent with the other capitalized navigation links in the 'Pages' section (e.g., Loaded Teas, Protein Shakes, Our Story). While not a layout defect, it's a visual inconsistency in text styling.\n4.  **Footer - Copyright/Privacy:** The text \"\u00a9 2026 Beehive Nutrition \u2022 Baxter, Tennessee \u2022\" and \"Privacy\" are on two separate lines, with \"Privacy\" significantly indented compared to the copyright line. This creates an uneven margin and an unaligned look."
+ },
+ {
+  "shot": "the-story_desktop.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n\n1.  **Header (Navigation Bar)**: The \"Email the shop\" button on the right side of the navigation bar is inconsistent in its alignment compared to the text navigation links. While the text links appear to be vertically centered within the navigation bar, the button is slightly misaligned, sitting lower than the text.\n2.  **\"A family habit\" Section**: The right-hand timeline/event list has a slight visual defect where the right border of the rectangular event containers (`11 Oak Nutrition opens...`, `Cookeville Nutrition reopens...`, etc.) is slightly misaligned or has an inconsistent gap with the edge of the screen compared to other elements or the implied grid. It appears to be too close to the screen edge.\n3.  **\"A family habit\" Section (Timeline Element)**: The text for the \"Cookeville-Putnam Chamber of Commerce\" link in the timeline area is slightly truncated or not fully visible due to being too close to the bottom border of its containing element.\n4.  **Footer (Copyright/Privacy)**: The copyright notice \"\u00a9 2026 Beehive Nutrition \u2022 Baxter, Tennessee \u2022 Privacy\" at the very bottom left of the footer appears to have an inconsistent vertical alignment or padding c"
+ },
+ {
+  "shot": "the-story_mobile.png",
+  "verdict": "DEFECTS",
+  "text": "VERDICT: DEFECTS\n1.  **Main Navigation:** The \"Menu\", \"Loaded Teas\", and \"Protein Shakes\" links are too close together, causing them to almost overlap. The spacing between \"Protein Shakes\" and \"Our Story\" is also inconsistent with the other navigation items.\n2.  **A family habit - \"Taste the lineup\" button:** The button has a narrow top/bottom margin, making it look vertically squished and not visually appealing.\n3.  **A family habit - Timeline (scrolling area):** The last entry in the timeline, \"\u2014 Cookeville-Putnam Chamber of Commerce\", is partially cut off at the bottom, indicating a potential overflow issue or insufficient padding/height for the container.\n4.  **Come see what the buzz is about - Contact box:** The vertical spacing between \"ADDRESS\", \"EMAIL\", \"GRAND OPENING\", and \"FOLLOW\" sections is inconsistent. \"EMAIL\" and \"GRAND OPENING\" have less space above them than \"ADDRESS\" and \"FOLLOW\".\n5.  **Come see what the buzz is about - Map iframe:** The map area is an empty black box, indicating an issue with loading the map content.\n6.  **Footer - Main Contact Info:** The email address \"beehivebaxtertn@gmail.com\" is not aligned with the other contact information (address) and is"
+ }
+]
